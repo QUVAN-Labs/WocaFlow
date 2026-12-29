@@ -1,99 +1,98 @@
-# WocaFuckOff 1.4
+# WocaFlow
 
-**Menej klikania. Viac času.**
+<p>
+  <img alt="Stav – Beta" src="https://img.shields.io/badge/Stav-Beta-7157D9?style=flat-square" />
+  <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-2675CF?style=flat-square" />
+  <img alt="Plánované vydanie – Early 2027" src="https://img.shields.io/badge/Release-Early%202027-167565?style=flat-square" />
+</p>
 
-WocaFuckOff je desktopová aplikácia pre Windows na automatizáciu precvičovania vo Wocabee. V jednom rozhraní spája výber balíčkov, spustenie riešenia, prehľad WocaPoints a nastavenia automatizácie.
+**WocaFlow je desktopový solver pre WocaBee.** Vyberieš balík slovíčok a stlačíš **Spustiť**. Solver vyhľadá správne preklady v textovom alebo obrázkovom slovníku, automaticky vyplní odpovede a priebežne zobrazuje stav WocaPoints.
 
-## Čo aplikácia ponúka
+> [!NOTE]
+> **WocaFlow je v bete.** Vydanie plánujeme na **začiatok roka 2027**. V sekcii [Releases](https://github.com/QUVAN-Labs/WocaFuckOff/releases) je zatiaľ dostupná predchádzajúca verzia **WocaFuckOff 1.4**. Jej inštalátor aj priečinky vo Windows používajú pôvodný názov projektu.
 
-- **Balíčky z Wocabee** — načítanie balíčkov, rozpoznanie dokončených a výber konkrétneho balíčka na precvičovanie.
-- **Automatické riešenie** — práca s lokálnym slovníkom a obrázkovým slovníkom, voliteľne s pripravenou funkciou AutoTranslate cez API autora.
-- **Prehľad WocaPoints** — načítanie bodov po prihlásení a počas riešenia.
-- **Nastaviteľné spúšťanie** — beh na pozadí alebo so zobrazeným prehliadačom a možnosť používať Double Points.
-- **Prispôsobiteľné rozhranie** — farebné témy, plynulé posúvanie a prehľad udalostí.
-- **Aktualizácie z GitHubu** — automatická aj ručná kontrola, s potvrdením pred stiahnutím a inštaláciou.
-- **Voliteľné oznámenia** — odosielanie stavu cez vlastné nastavenie ntfy.
+[Stiahnuť verziu 1.4 pre Windows](https://github.com/QUVAN-Labs/WocaFuckOff/releases/download/1.4/WocaFuckOff-Setup-1.4.exe) · [Poznámky k vydaniu](https://github.com/QUVAN-Labs/WocaFuckOff/releases/tag/1.4) · [Licencia](./LICENSE)
 
-## Inštalácia
+## Ako solver funguje
 
-Potrebuješ 64-bitový Windows, internetové pripojenie a účet Wocabee.
+| Krok | Čo robí WocaFlow |
+| --- | --- |
+| **Výber balíka** | Načíta balíky z účtu WocaBee a rozlíši splnené balíky od tých, ktoré ešte treba dokončiť. |
+| **Hľadanie odpovede** | Pri textových úlohách používa lokálny slovník. Pri obrázkových úlohách hľadá zodpovedajúce slovíčko v obrázkovom slovníku. |
+| **Automatické riešenie** | Vypĺňa odpovede vo vybranom balíku. Priebeh môžeš sledovať v okne prehliadača alebo nechať solver bežať na pozadí. |
+| **WocaPoints** | Načíta stav bodov po prihlásení a aktualizuje ho počas riešenia. |
 
-1. Spusti `WocaFuckOff-Setup-1.4.exe`.
-2. Dokonči inštaláciu a otvor WocaFuckOff.
-3. Zadaj prihlasovacie údaje do Wocabee. Aplikácia ich pred uložením overí.
-4. V ľavom menu otvor **Balíčky**, vyber balíček a na hlavnej obrazovke stlač **SPUSTIŤ**.
+## Inštalácia a prvé spustenie verzie 1.4
 
-Inštalátor obsahuje aplikáciu aj Chromium. Pri použití hotového inštalátora nemusíš samostatne pripravovať Python ani vývojové knižnice.
+Potrebuješ **64-bitový Windows**, internetové pripojenie a účet WocaBee. Inštalátor obsahuje aj Chromium.
 
-> **Inštalácia aj aktualizácia zachovávajú lokálne dáta aplikácie**, vrátane prihlásenia, nastavení, slovníkov, cache a profilov prehliadača v `%LOCALAPPDATA%\WocaFuckOff`.
+1. Spusti `WocaFuckOff-Setup-1.4.exe` a dokonči inštaláciu.
+2. Otvor aplikáciu a prihlás sa do WocaBee.
+3. V ľavom menu otvor **Balíčky** a vyber balík, ktorý chceš vyriešiť.
+4. Na hlavnej obrazovke stlač **Spustiť**. Priebeh nájdeš v časti **Udalosti**.
 
-Aplikácia sa inštaluje do `%LOCALAPPDATA%\Programs\WocaFuckOff`.
+## Nastavenia verzie 1.4
 
-## Novinky vo verzii 1.4
-
-- **Aktualizácia jedným potvrdením:** pri novej verzii stačí kliknúť na **Nainštalovať**. Aplikácia aktualizáciu stiahne, overí a nainštaluje potichu.
-- **Zachovanie dát:** inštalátor už nemaže prihlásenie, nastavenia, slovníky, cache ani profily prehliadača. Tichá aktualizácia zachová aj vybraný jazyk.
-- **Viditeľný priebeh:** počas sťahovania a inštalácie sa zobrazuje existujúce animované načítavacie koliesko. Po úspešnej aktualizácii sa aplikácia automaticky znovu spustí.
-- **Bezpečné odovzdanie inštalácie:** pomocný proces počká na ukončenie aplikácie a uvoľnenie jej súborov. Overenie veľkosti a SHA-256 zostáva zachované; pri chybe sa zobrazí upozornenie.
-- **Opravené číslo verzie v inštalátore:** číslo 1.4 sa vykresľuje spolu s bodkou ako jeden text, bez neprirodzených medzier.
-- **Zjednotený Cancel:** tlačidlo zrušenia vo výbere jazyka má rovnakú farbu povrchu ako Cancel na hlavnej obrazovke inštalátora.
-- **Zrušenie inštalácie v jednom okne:** potvrdenie sa zobrazí priamo v pôvodnom okne; nevytvára druhé prekrývajúce sa okno. Tlačidlo Continue a kláves Escape vrátia používateľa späť.
-- **Modernejšie bočné menu:** zaoblené tlačidlá, zjednotené rozostupy, zarovnané ikony a názvy, zvýraznenie pri prejdení myšou, stlačení aj ovládaní klávesnicou.
-- **Verzia 1.4** v aplikácii, inštalátore a vlastnostiach EXE; aktualizovaný popis aktualizácií v Nastaveniach.
-
-Podrobnosti a pokyny k prechodu zo starších verzií: [poznámky k vydaniu 1.4](RELEASE_1.4.md).
-
-## Nastavenia a AutoTranslate
-
-### Jazyk rozhrania
-
-Inštalátor pri prvom spustení predvolí jazyk podľa zobrazovacieho jazyka Windows. Pod tlačidlami zobrazuje jeho konkrétny názov; kliknutím otvoríš ponuku jazykov. Voľba sa odovzdá aplikácii a dá sa neskôr zmeniť v **Nastavenia → Jazyk** bez reštartu a bez zastavenia automatizácie. Ani jedna ponuka nezobrazuje položku „System default“.
-
-Podporované jazyky: slovenčina, angličtina, čeština, nemčina, francúzština, španielčina, taliančina, portugalčina, poľština, maďarčina, ukrajinčina, ruština, zjednodušená čínština, japončina, kórejčina, turečtina, arabčina a hindčina. Pri nepodporovanom systémovom jazyku sa použije angličtina. Arabčina používa rozloženie sprava doľava.
-
-Prekladové súbory sú pribalené a fungujú bez internetu. Kontroly overujú úplné pokrytie katalógov, neprázdne texty a zachovanie premenných aj formátovania. Dlhšie texty vychádzajú zo strojových prekladov; úplná odborná jazyková korektúra všetkých jazykov nebola vykonaná. Názvy vlastných balíčkov, prihlasovacie údaje a jazyk precvičovania sa pri prepnutí rozhrania nemenia.
-
-V **Nastaveniach** môžeš zmeniť tému, zobrazenie prehliadača, Double Points, AutoTranslate, prihlasovacie údaje a automatickú kontrolu aktualizácií.
-
-AutoTranslate je už integrovaný a pripravený na používanie cez API autora. Napojenie je šifrované a používateľ nemusí zadávať vlastný API kľúč ani nastavovať prekladovú službu. Funkciu stačí zapnúť v Nastaveniach.
+| Funkcia | Možnosti |
+| --- | --- |
+| **AutoTranslate** | Voliteľný preklad cez API autora. Vlastný API kľúč nepotrebuješ. |
+| **Double Points** | Pred spustením si môžeš zvoliť režim dvojnásobných bodov. |
+| **Oznámenia** | Odosielanie stavu riešenia na vlastný server ntfy. |
+| **Rozhranie** | Farebné témy a 18 jazykov. Jazyk rozhrania môžeš zmeniť aj počas riešenia. |
+| **Aktualizácie** | Automatická kontrola pri štarte alebo ručná kontrola v nastaveniach. Inštaláciu novej verzie potvrdíš v aplikácii. |
 
 ## Dáta a súkromie
 
-WocaFuckOff nevyžaduje vlastný účet a nemá vlastnú telemetriu ani cloudovú synchronizáciu. Prihlasovacie údaje, nastavenia, slovníky a história sa ukladajú lokálne do `%LOCALAPPDATA%\WocaFuckOff`.
+WocaFlow nevyžaduje samostatný účet. Verzia 1.4 ukladá prihlasovacie údaje, nastavenia, slovníky, históriu a profily prehliadača lokálne do `%LOCALAPPDATA%\WocaFuckOff`. Aplikácia nemá vlastnú telemetriu ani cloudovú synchronizáciu.
 
-Sieťové spojenia závisia od používaných funkcií:
-
-| Služba | Účel |
+| Služba | Kedy ju aplikácia používa |
 | --- | --- |
-| Wocabee | Overenie prihlásenia, načítanie triedy, balíčkov a bodov, precvičovanie. |
-| API autora (AutoTranslate) | Spracovanie prekladaného textu pri zapnutom AutoTranslate. |
-| GitHub | Kontrola a sťahovanie aktualizácií. |
-| Nastavený server ntfy | Voliteľné odosielanie stavu. |
+| WocaBee | Pri prihlásení, načítaní balíkov, kontrole bodov a odosielaní odpovedí. |
+| API autora | Pri zapnutom AutoTranslate sa text určený na preklad odosiela na spracovanie. |
+| GitHub | Pri kontrole a sťahovaní aktualizácií. |
+| ntfy | Pri odosielaní oznámení, ak si ich nastavíš. |
 
-## Aktualizácie
+## Časté otázky
 
-Aplikácia kontroluje stabilné vydania repozitára `alf3x41/wocafuckoff`. Automatickú kontrolu po štarte možno vypnúť; ručná kontrola je dostupná v Nastaveniach. Rovnaká verzia sa ako aktualizácia neponúkne.
+<details>
+<summary><strong>Čo ak sa vybraný balík nespustí?</strong></summary>
 
-Po oznámení novej verzie stačí kliknúť na **Nainštalovať**. Počas sťahovania a tichej inštalácie sa zobrazuje načítavacie koliesko. Pred spustením inštalátora sa overí jeho veľkosť a SHA-256. Aplikácia sa po úspešnej aktualizácii automaticky spustí; uložené dáta zostanú zachované.
+Otvor **Balíčky**, obnov výber a skontroluj **Udalosti**. Ak aplikácia nedokáže jednoznačne určiť ID balíka, zastaví sa, aby nespustila iný balík.
 
-Pre vydanie 1.4 sa používa tag `v1.4` a príloha `WocaFuckOff-Setup.exe`. Aktualizátor vyžaduje SHA-256 digest prílohy poskytovaný GitHubom. Prístup k súkromnému repozitáru podporuje cez lokálne poverenie `WocaFuckOff/GitHub`.
+</details>
 
-## Licencia a distribúcia
+<details>
+<summary><strong>Čo ak AutoTranslate neodpovedá?</strong></summary>
 
-WocaFuckOff je proprietárna aplikácia distribuovaná iba ako hotový súbor `.exe`. Zdrojový kód nie je verejne sprístupnený. Používanie aplikácie upravujú [licenčné podmienky](LICENCE).
+Skontroluj pripojenie, zapnutie funkcie v **Nastaveniach** a hlásenia v časti **Udalosti**. Ak je prekladové API dočasne nedostupné, skús to neskôr.
 
-## Riešenie problémov
+</details>
 
-- **Prihlásenie zlyhá:** skontroluj údaje a pripojenie. Pri dočasnom zablokovaní prihlasovania počkaj a skús to znova.
-- **Balíček sa nespustí:** otvor **Balíčky** v ľavom menu, obnov jeho výber a pozri si Udalosti. Pri chýbajúcom alebo nejednoznačnom ID aplikácia nevyberie náhradný balíček.
-- **AutoTranslate nefunguje:** skontroluj, či je funkcia zapnutá, internetové pripojenie a hlásenia v Udalostiach. Pri nedostupnosti API skús preklad neskôr.
-- **Aktualizácia sa neponúka:** over dostupnosť novšieho stabilného vydania a jeho inštalačnej prílohy s SHA-256 digestom.
-- **Staršia verzia hlási neplatnú adresu inštalátora:** stiahni inštalátor 1.4 ručne z GitHub Releases. Chybu spôsobovala kontrola veľkých a malých písmen v názve repozitára; starý aktualizátor ju nedokáže sám obísť.
+<details>
+<summary><strong>Zostanú pri aktualizácii zachované moje dáta?</strong></summary>
 
-Kompatibilita s novým zoznamom balíčkov bola overovaná na lokálnych HTML ukážkach. Toto overenie nezahŕňa celý priebeh precvičovania na živom účte Wocabee; zmeny jeho webového rozhrania môžu vyžadovať ďalšiu úpravu aplikácie.
+Inštalátor verzie 1.4 zachová prihlásenie, nastavenia, slovníky aj profily prehliadača. Pred inštaláciou aktualizátor overí veľkosť súboru a jeho kontrolný súčet SHA-256. Po dokončení sa aplikácia znova spustí.
+
+Ak staršia verzia hlási neplatnú adresu inštalátora, stiahni ho ručne zo sekcie **Assets** pri [vydaní 1.4](https://github.com/QUVAN-Labs/WocaFuckOff/releases/tag/1.4).
+
+</details>
+
+<details>
+<summary><strong>Ktoré jazyky rozhrania sú dostupné?</strong></summary>
+
+Slovenčina, čeština, angličtina, nemčina, francúzština, španielčina, taliančina, portugalčina, poľština, maďarčina, ukrajinčina, ruština, zjednodušená čínština, japončina, kórejčina, turečtina, arabčina a hindčina.
+
+Jazyk zmeníš v časti **Nastavenia → Jazyk**. Zmena neovplyvní jazyk precvičovania ani názvy balíkov. Niektoré dlhšie texty sú preložené strojovo.
+
+</details>
+
+> [!IMPORTANT]
+> Funkčnosť solvera závisí od webového rozhrania WocaBee. Kompatibilita verzie 1.4 s novým zoznamom balíkov bola overená na lokálnych ukážkach. Celý priebeh riešenia na živom účte nebol súčasťou tohto testu.
+
+## Licencia
+
+WocaFlow je proprietárny softvér na osobné, nekomerčné použitie. Projekt sa distribuuje ako inštalátor pre Windows. Zdrojový kód nie je verejný. Podrobnosti nájdeš v [licenčných podmienkach](./LICENSE).
 
 ---
 
-© 2026 Alex Polák. Všetky práva vyhradené.
-
-
+© 2026 Alex Polák · [QUVAN](https://github.com/QUVAN-Labs)
