@@ -11,20 +11,26 @@ Windows x64 &nbsp; · &nbsp; Beta
 > [!NOTE]
 > **The public release of WocaFlow is planned for early 2027.**
 
-## Features
+## Pack modes
 
-- **Packs and levels.** Sign in to see packs from your WocaBee account and track progress through each level.
-- **Two modes.** The app selects, pairs or fills in answers for standard exercises. For timed translations it looks up words in the pack dictionary.
-- **WocaPoints.** Follow changes to your score on the home screen.
+For each pack, WocaFlow shows the action currently available in WocaBee.
+
+| Mode | When it’s available | What happens |
+| --- | --- | --- |
+| **Start** | The pack is incomplete and the deadline hasn’t passed. | WocaFlow works through exercises such as memory games, word building and sentence completion. It progresses through the levels and stops at **3/3**. |
+| **Practice** | The pack is complete or the deadline has passed. | WocaFlow automatically selects **Falling Word for 2 WP** and enters translations before time runs out. |
+
+**What do 1 WP and 2 WP mean?** These are two practice options in WocaBee. The **1 WP** option offers exercises similar to those in Start mode. WocaFlow skips it and uses **2 WP**, so you don’t need to choose a point value.
 
 ## Getting started
 
-Once the beta is available, sign in to WocaBee, open **Packs** and select a pack. Choose a mode that matches the exercise type before starting.
+1. Sign in to WocaBee and open **Packs**.
+2. Filter the list by **All**, **Start** or **Practice**.
+3. Select a pack and run the available action. Track completed levels in the pack and check your WocaPoints on the home screen.
 
-| Mode | Exercises |
-| --- | --- |
-| **1 WP** | Translation choices, typing words, picture tasks, matching and sentence completion |
-| **2 WP** | Timed translations |
+After all three levels are complete, WocaFlow stops. To practice, select the pack again under **Practice**.
+
+## Customization
 
 Use settings to switch between Slovak and English, change the theme and adjust animations and notifications.
 

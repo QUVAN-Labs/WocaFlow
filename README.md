@@ -11,20 +11,26 @@ Windows x64 &nbsp; · &nbsp; Beta
 > [!NOTE]
 > **Verejné vydanie WocaFlow je plánované na začiatok roka 2027.**
 
-## Čo dokáže
+## Režimy balíkov
 
-- **Balíky a úrovne.** Po prihlásení zobrazí balíky z tvojho účtu WocaBee a priebeh jednotlivých úrovní.
-- **Dva režimy.** Pri bežných úlohách aplikácia vyberá, páruje alebo dopĺňa odpovede. Pri časovaných prekladoch vyhľadá preklad v slovníku balíka.
-- **WocaPoints.** Na domovskej obrazovke sleduješ zmeny počtu bodov.
+Pri každom balíku WocaFlow zobrazí akciu, ktorú práve ponúka WocaBee.
+
+| Režim | Kedy je dostupný | Ako funguje |
+| --- | --- | --- |
+| **Začať** | Balík ešte nie je splnený a termín neuplynul. | WocaFlow rieši jednotlivé úlohy, napríklad pexeso, skladanie slovíčok a dopĺňanie viet. Postupuje po úrovniach až do **3/3** a potom sa zastaví. |
+| **Precvičiť** | Balík je už splnený alebo je po termíne. | WocaFlow automaticky vyberie **Falling Word za 2 WP** a zadáva preklady v časovom limite. |
+
+**Čo znamená 1 WP a 2 WP?** Ide o dve možnosti precvičovania vo WocaBee. Pri **1 WP** sú úlohy podobné tým v režime Začať. WocaFlow túto možnosť preskočí a použije **2 WP**. Pred spustením teda nemusíš vyberať medzi 1 WP a 2 WP.
 
 ## Ako začať
 
-Po sprístupnení bety sa prihlás do WocaBee, otvor **Balíky** a vyber balík. Pred spustením si zvoľ režim podľa typu cvičenia.
+1. Prihlás sa do WocaBee a otvor **Balíky**.
+2. Vyber filter **Všetko**, **Začať** alebo **Precvičiť**.
+3. Vyber balík a spusti dostupnú akciu. Priebeh sleduj podľa dokončených úrovní a aktuálny počet WocaPoints nájdeš na domovskej obrazovke.
 
-| Režim | Cvičenia |
-| --- | --- |
-| **1 WP** | Výber prekladu, písanie slovíčok, obrázkové úlohy, párovanie a dopĺňanie viet |
-| **2 WP** | Časované preklady |
+Po splnení všetkých troch úrovní WocaFlow neprejde do precvičovania automaticky. Ak chceš pokračovať, vyber balík znova cez **Precvičiť**.
+
+## Prispôsobenie
 
 V nastaveniach môžeš prepnúť slovenčinu a angličtinu, zmeniť tému, animácie aj upozornenia.
 
